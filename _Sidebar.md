@@ -1,5 +1,5 @@
 1. [Introduction](/kc9wwh/MakeMeAdminPy/wiki/Introduction)
      1. [Components](/kc9wwh/MakeMeAdminPy/wiki/Components)
      2. [Requirements](/kc9wwh/MakeMeAdminPy/wiki/Requirements)
-2. [Quick Start](/kc9wwh/MakeMeAdminPy/wiki/QuickStart)
-3. [FAQ's](/kc9wwh/MakeMeAdminPy/wiki/FAQs)
+2. [Quick Start Guide](/kc9wwh/MakeMeAdminPy/wiki/Quick-Start-Guide)
+3. [FAQ's](/kc9wwh/MakeMeAdminPy/wiki/FAQ's)
