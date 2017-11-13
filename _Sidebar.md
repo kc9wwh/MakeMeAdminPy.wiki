@@ -2,5 +2,6 @@
      1. [Components](/kc9wwh/MakeMeAdminPy/wiki/Components)
      2. [Requirements](/kc9wwh/MakeMeAdminPy/wiki/Requirements)
 2. [Quick Start Guide](/kc9wwh/MakeMeAdminPy/wiki/Quick-Start-Guide)
-3. [Multiple Org Admins](/kc9wwh/MakeMeAdminPy/wiki/Multiple-Org-Admins)
-4. [FAQ's](/kc9wwh/MakeMeAdminPy/wiki/FAQ's)
+3. [Encrypted Strings](/kc9wwh/MakeMeAdminPy/wiki/Encrypted-Strings)
+4. [Multiple Org Admins](/kc9wwh/MakeMeAdminPy/wiki/Multiple-Org-Admins)
+5. [FAQ's](/kc9wwh/MakeMeAdminPy/wiki/FAQ's)
