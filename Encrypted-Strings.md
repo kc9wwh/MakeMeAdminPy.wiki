@@ -1,1 +1,1 @@
-_Coming Soon..._
+_[Check out this quick video demo of how to generate EncryptedStrings in Python...](https://youtu.be/KoBGMPTU9Io)_
